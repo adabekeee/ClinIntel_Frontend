@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Medical-themed color palette */
+    --background: 210 40% 98%;
+    --foreground: 215 25% 27%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 27%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 27%;
+
+    /* Trustworthy medical blue */
+    --primary: 210 100% 56%;
+    --primary-foreground: 0 0% 100%;
+    --primary-soft: 210 100% 97%;
+
+    /* Caring medical green */
+    --secondary: 142 76% 36%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-soft: 142 76% 96%;
+
+    /* Calming medical backgrounds */
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    /* Gentle accent colors */
+    --accent: 200 100% 91%;
+    --accent-foreground: 215 25% 27%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 210 100% 56%;
+
+    --radius: 0.75rem;
+
+    /* Medical chat specific colors */
+    --chat-user: 210 100% 56%;
+    --chat-user-foreground: 0 0% 100%;
+    --chat-bot: 0 0% 100%;
+    --chat-bot-foreground: 215 25% 27%;
+    --chat-background: 210 40% 98%;
+    
+    /* Gradients for medical warmth */
+    --gradient-primary: linear-gradient(135deg, hsl(210 100% 56%), hsl(200 100% 65%));
+    --gradient-secondary: linear-gradient(135deg, hsl(142 76% 36%), hsl(152 76% 46%));
+    --gradient-background: linear-gradient(180deg, hsl(210 40% 98%), hsl(210 40% 95%));
+    --gradient-chat: linear-gradient(135deg, hsl(210 40% 98%), hsl(200 40% 96%));
+
+    /* Animation timing */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark mode medical theme */
+    --background: 215 28% 17%;
+    --foreground: 210 40% 98%;
+
+    --card: 215 28% 19%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 215 28% 19%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 100% 65%;
+    --primary-foreground: 215 28% 17%;
+    --primary-soft: 210 100% 12%;
+
+    --secondary: 142 76% 46%;
+    --secondary-foreground: 215 28% 17%;
+    --secondary-soft: 142 76% 12%;
+
+    --muted: 215 28% 25%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 200 100% 25%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 215 28% 25%;
+    --input: 215 28% 25%;
+    --ring: 210 100% 65%;
+
+    --chat-user: 210 100% 65%;
+    --chat-user-foreground: 215 28% 17%;
+    --chat-bot: 215 28% 19%;
+    --chat-bot-foreground: 210 40% 98%;
+    --chat-background: 215 28% 17%;
+    
+    --gradient-primary: linear-gradient(135deg, hsl(210 100% 65%), hsl(200 100% 70%));
+    --gradient-secondary: linear-gradient(135deg, hsl(142 76% 46%), hsl(152 76% 56%));
+    --gradient-background: linear-gradient(180deg, hsl(215 28% 17%), hsl(215 28% 14%));
+    --gradient-chat: linear-gradient(135deg, hsl(215 28% 17%), hsl(215 28% 20%));
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
